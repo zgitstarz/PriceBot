@@ -1,0 +1,4 @@
+A telegram bot developed in rust which fetches the current bitcoin price using coingecko api.
+features:
+ability to save user state and save them in a sqlite database
+access apis
