@@ -13,8 +13,8 @@ pub async fn fetch_price() -> String {
 
 
 
-    let res = reqwest::blocking::get(PRICE_API_URL)
-    .unwrap().json::<CPrice>().unwrap();
+    let res = reqwest::get(PRICE_API_URL).await
+    .unwrap().json::<CPrice>().await.unwrap();
 
     res["bitcoin"]["usd"].to_string()
 }
